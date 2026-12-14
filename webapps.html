@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Justin Gleba's landing website. This page has a list of hosted web applications">
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <title>jgleba.com - WebApps</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+    html,body{height:100%}
+    body{display:flex;flex-direction:column;min-height:100vh;background:#f4f4f4;color:#333}
+
+    header,footer{
+      background: linear-gradient(270deg, #ffffff, #b7ffb7, #00c853);
+      background-size:600% 600%;
+      animation:limeGlow 6s ease infinite;
+      color:#000;
+      padding:1rem 0;
+    }
+
+    .container{width:90%;max-width:1100px;margin:auto}
+
+    nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+
+    .brand{font-weight:bold;font-size:1.4rem}
+
+    nav ul{list-style:none;display:flex;gap:20px}
+
+    nav ul li a{color:#111;text-decoration:none}
+
+    section{flex:1;padding:2rem 0}
+
+    .card{background:#fff;padding:1.5rem;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+
+    table{width:100%;border-collapse:collapse;margin-top:1rem}
+    th,td{padding:12px;border-bottom:1px solid #ddd;text-align:left}
+    th{background:#eaffea}
+
+    footer{text-align:center;margin-top:auto}
+
+    @keyframes limeGlow{
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ===== HAMBURGER MENU ===== */
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle { display: block; }
+
+      nav ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 10px;
+      }
+
+      nav ul.active { display: flex; }
+
+      nav ul li {
+        margin: 10px 0;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="brand">JUSTIN GLEBA</div>
+
+      <!-- hamburger button -->
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+      <!-- menu -->
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="webapps.html">WebApps</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/jgleba">Github</a></li>
+        <li><a href="https://www.linkedin.com/in/justin-g-5609858b/">Linkedin</a></li>
+        <li><a href="https://jgleba.com/status">Status</a></li>
+      </ul>
+
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="card">
+      <!--<h1>Web Apps</h1>-->
+      <table>
+        <tr><th>Name & Link</th><th>Description</th></tr>
+
+<tr><td>
+<a href="https://bitwarden.jgleba.com">Bitwarden</a> <td> Password manager </td>
+</td></tr>
+<tr><td>
+<a href="https://myvdesktop.com">Guacamole</a> <td> HTML5 remote desktop web app </td>
+</td></tr>
+<tr><td>
+<a href="https://mail.jgleba.com">Mail</a> <td> Exchange OWA </td>
+</td></tr>
+<tr><td>
+<a href="https://masto.jgleba.com">Mastodon</a> <td> Social Networking </td>
+</td></tr>
+<tr><td>
+<a href="https://nc2.jgleba.com">Nextcloud</a> <td> Dropbox alternative </td>
+</td></tr>
+<tr><td>
+<a href="https://np.jgleba.com">Minimalist Web Notepad</a><td> Notepad app </td>
+</td></tr>
+<tr><td>
+<a href="https://ntfy.jgleba.com">Ntfy</a><td> Notifications </td>
+</td></tr>
+<tr><td>
+<a href="https://passcheck.jgleba.com">Passcheck</a><td> Password generator, checker </td>
+</td></tr>
+<tr><td>
+<a href="https://plex.jgleba.com">Plex</a> <td> Media player / media streaming </td>
+</td></tr>
+<tr><td>
+<a href="https://rustpad.jgleba.com">Rustpad</a><td> Notes app </td>
+</td></tr>
+<tr><td>
+<a href="https://seafile2.jgleba.com">Seafile</a> <td> Dropbox alternative </td>
+</td></tr>
+<tr><td>
+<a href="https://search.jgleba.com">SearXNG</a> <td>Search Engine </td>
+</td></tr>
+<tr><td>
+<a href="https://shaarli.jgleba.com">Shaarli</a> <td>Bookmarks </td>
+</td></tr>
+<tr><td>
+<a href="https://twosheeep.com">twosheeep (Now Blank)</a><td> Traffic test </td>
+</td></tr>
+<tr><td>
+<a href="https://twothreeee.com">twotheeee</a><td>Log Unit Converter - Traffic test </td>
+</td></tr>
+<tr><td>
+<a href="https://walla.jgleba.com">Wallabag (v1)</a> <td> Site bookmarker </td>
+</td></tr>
+<tr><td>
+<a href="https://walla2.jgleba.com">Wallabag (v2)</a> <td> Site bookmarker </td>
+</td></tr>
+<tr><td>
+<a href="https://attend.jgleba.com">Attendize</a> <td> Ticket and event management platform (currently offline) 
+</td></td></tr>
+<tr><td>
+<a href="https://baun.jgleba.com">Baun</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://blogo.jgleba.com">BlogoText</a><td> Blog (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://bludit.jgleba.com">Bludit</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://bookstack.jgleba.com">Bookstack</a> <td> Notes app (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://bozon.jgleba.com">BoZon</a> <td> URL shortener, file share (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://cadmus.jgleba.com">Cadmus</a><td> Blog  (currently offline)</td>
+</td></tr>
+<tr><td>
+<a href="https://classifieds.jgleba.com">Yclas</a> <td>Classifieds site (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://cl.jgleba.com">craigslist (WordPress)</a><td> Traffic test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://s.jgleba.com">devShort</a> <td> URL shortener (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://filerun.jgleba.com">Filerun</a> <td> Dropbox alternative (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://forum.jgleba.com">phpBB</a> <td> Forum (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://rss.jgleba.com">FreshRSS</a><td> RSS feed reader (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://rsstext.jgleba.com">Full-text rss</a><td> RSS to text (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://git.jgleba.com">Gitlab</a> <td> Github alternative (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://glpi.jgleba.com">GLPI</a> <td> IT support ticketing system (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://grav.jgleba.com">Grav</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://gs.jgleba.com">GetSimple</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://htmly.jgleba.com">HTMLy</a><td> Blog  (currently offline)</td>
+</td></tr>
+<tr><td>
+<a href="https://invoices.jgleba.com">Invoice Ninja</a> <td> Invoicing, expenses & time management app (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://meet.jgleba.com">Jitsi</a> <td> Video conferencing (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://joomla.jgleba.com">Joomla</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://board.jgleba.com">Kanboard</a> <td> Kanban board (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://explorer.jgleba.com">KodExplorer</a><td> Web file manager (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://rss2.jgleba.com">KrISS</a><td> RSS feed reader (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://survey.jgleba.com">LimeSurvey</a> <td> Survey platform (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://magento.jgleba.com">Magento</a><td> eCommerce platform (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://mw.jgleba.com">Microweber</a><td> Drag and drop eCommerce platform (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://notes2.jgleba.com">NoteSelf</a> <td> Notes app (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://october.jgleba.com">October</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://odoo.jgleba.com">Odoo 17 CE</a> <td> Business ERP system (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://orangehrm.jgleba.com">OrangeHRM</a><td> HRM web app (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://tickets.jgleba.com">osTicket</a> <td> IT support ticketing system (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://pagekit.jgleba.com">Pagekit</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://paste.jgleba.com">Paste</a> <td> Pastebin (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://phplist.jgleba.com">phpList</a> <td> Marketing email platform (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://pico.jgleba.com">Pico</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://presta.jgleba.com">Prestashop</a><td> eCommerce platform (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://shop.jgleba.com">Shop</a><td> eCommerce platform - Wordpress + Storefront + WooCommerce (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://uguu.jgleba.com">Uguu</a> <td> Temporary file hosting / file share (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://auction.jgleba.com">WeBid</a><td> Auction site (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://wonder.jgleba.com">Wonder</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://wp.jgleba.com">WordPress</a><td> CMS test (currently offline) </td>
+</td></tr>
+<tr><td>
+<a href="https://short.jgleba.com">YOURLS</a> <td> URL shortener (currently offline) </td>
+</td></tr>
+
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2026 JGleba</p></footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById('menu').classList.toggle('active');
+}
+</script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.jgleba.com/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+</body>
+</html>

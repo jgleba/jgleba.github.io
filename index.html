@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Justin Gleba's landing website. Justin is a Network and Systems Administrator. This site also has has a bit of information about Justin as well as links to projects.">
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <title>jgleba.com - Home</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    html, body { height: 100%; }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header, footer {
+      background: linear-gradient(270deg, #ffffff, #b7ffb7, #00c853);
+      background-size: 600% 600%;
+      animation: limeGlow 6s ease infinite;
+      color: #000;
+      padding: 1rem 0;
+    }
+
+    .container { width: 90%; max-width: 1100px; margin: auto; }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: bold;
+      font-size: 1.4rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #111;
+      text-decoration: none;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    section { padding: 2rem 0; flex: 1; }
+
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer { text-align: center; margin-top: auto; }
+
+    @keyframes limeGlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle { display: block; }
+      nav ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 10px;
+      }
+      nav ul.active { display: flex; }
+      nav ul li { margin: 10px 0; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="brand">JUSTIN GLEBA</div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="webapps.html">WebApps</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/jgleba">Github</a></li>
+        <li><a href="https://www.linkedin.com/in/justin-g-5609858b/">Linkedin</a></li>
+        <li><a href="https://jgleba.com/status">Status</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="card">
+      <p><b> Sr. Network & Systems Administrator </b> </p>
+      <p>Data Center Operations </p>
+      <p>Infrastructure Design and Consulting</p>
+      <p>Hosting </p>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2026 JGleba</p></footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById('menu').classList.toggle('active');
+}
+</script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.jgleba.com/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+</body>
+</html>
